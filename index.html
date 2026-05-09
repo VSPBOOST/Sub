@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VSPBOOST - Подключение</title>
+  <style>
+    :root {
+      --bg-color: #0b0e14;
+      --card-bg: #161b22;
+      --text-main: #ffffff;
+      --text-dim: #8b949e;
+      --accent-blue: #3b82f6;
+      --accent-purple: #8957e5;
+      --accent-green: #1a8917;
+      --warning-bg: rgba(210, 153, 34, 0.1);
+      --warning-border: #d29922;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    .container { width: 100%; max-width: 400px; text-align: center; }
+    .logo { font-size: 32px; font-weight: 800; margin: 20px 0 10px; letter-spacing: 1px; }
+    .description { color: var(--text-dim); font-size: 14px; margin-bottom: 30px; }
+
+    .warning-box {
+      background: var(--warning-bg); border: 1px solid var(--warning-border);
+      border-radius: 12px; padding: 12px; font-size: 13px;
+      display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 20px;
+    }
+
+    .support-btn {
+      background: var(--accent-blue); color: white; text-decoration: none;
+      display: block; padding: 14px; border-radius: 50px; font-weight: 600; margin-bottom: 40px;
+    }
+
+    .sub-card {
+      background: var(--card-bg); border-radius: 24px; padding: 25px;
+      text-align: left; border: 1px solid #30363d; margin-bottom: 25px;
+    }
+    .sub-header { font-size: 24px; font-weight: 700; margin-bottom: 15px; text-align: center; }
+    
+    .feature-list { list-style: none; padding: 0; margin: 0 0 20px 0; }
+    .feature-item { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 15px; }
+    .check { color: #238636; font-weight: bold; }
+
+    .hint-text {
+      color: var(--text-dim); font-size: 12px; text-align: center;
+      margin: 15px 0 10px; display: block;
+    }
+
+    .action-btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; padding: 16px; border-radius: 16px;
+      text-decoration: none; font-weight: 700; margin-bottom: 10px;
+      box-sizing: border-box; transition: all 0.2s ease;
+      cursor: pointer; border: none; font-size: 16px; gap: 12px;
+    }
+    .action-btn:active { transform: scale(0.98); }
+    
+    .happ-btn { background: var(--accent-purple); color: white; }
+    .copy-btn { background: #21262d; color: var(--text-main); border: 1px solid #30363d; }
+    .copy-btn.success { background: #238636; border-color: #238636; }
+    
+    .incy-btn { background: var(--accent-green); color: white; cursor: default; }
+    .tun-btn { background: #000000; color: white; border: 1px solid #30363d; cursor: default; }
+
+    .info-card {
+      background: var(--card-bg); border-radius: 20px; padding: 20px;
+      text-align: left; border: 1px solid #30363d; margin-bottom: 15px;
+    }
+    .info-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .info-text { color: var(--text-dim); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">VSPBOOST</div>
+    <div class="description">Надежные серверы и полная конфиденциальность.</div>
+
+    <div class="warning-box">
+      <span>⚠️</span>
+      <span>Убедитесь, что у вас установлен <b>Happ / 2raytun / INCY</b></span>
+    </div>
+
+    <a href="https://t.me/VSPBOOST" target="_blank" class="support-btn">Поддержка в Телеграме</a>
+
+    <div class="sub-card">
+      <div class="sub-header">🚩 Sub 🚩</div>
+      
+      <div class="feature-list">
+        <div class="feature-item"><span class="check">✓</span> Working configs(белые спысяки)</div>
+        <div class="feature-item"><span class="check">✓</span> Сервера под мобильный интернет</div>
+        <div class="feature-item"><span class="check">✓</span> Изменение MTU(от глушилок)</div>
+        <div class="feature-item"><span class="check">✓</span> Быстрые сервера</div>
+        <div class="feature-item"><span class="check">✓</span> Сервера для игр</div>
+      </div>
+      
+      <!-- Happ -->
+      <a href="happ://crypt5/neirxsvziC62ml9o4w26HKBHVbFFkYsMQ5Xmtmk+EVIUNl4P+zLFnWFzfYxA6FmOhMNHjw1lCw3GauFG2MTgfBuzw6M17Cj53+QK3d1Gk6R8fm4c9Io5W4+JJxOnGmtCGmDoCyNki41+H24kvjIvDJrlAcw9IubyIdb91b4kBumyD79YnI8QgeZztv0kXp2lQXCcScYRODoGdkTZgE2NIu0ve2G7Iil4y1ZphF3hIwkRbHYFQ7QbS43RuUj9yIqql1BGXfW2W7dvJinT6JYbpU4Q==pgniNyxEmd8MwnXy0jYMknP+G4lSsBvrzxuULrf637cMCnVP76/lKdmz3Ttl+cGvVQI0HmGztxiDH7ps2Q27A3OsE01v3m2NnNvv3YHVlU4Dv6L8N1d5kYHBk0/AdXj4ZceowXN5hdctLKMWvJGu/qfbHgo0YPv2987MuRNeJac860km16JSZeM1CxnuK3vcr/t5TJ1SlDvflLvSWNnnT3XlBRfuGhmFs1nrmp0qfXNe1o63YfduXVQgl8WqjUyBDOg1jpV7RxK2TDiwjFA0XP5ZkRbBGQ9pSl9DPP1oqvYQgSo1oKnVG8WykPA9VBBBcWF4vp6WDrBkAWoubkyBI6V/aAj8Dq7TWeXAifn1pEmCeX83zhK2T00BtF+NFDvxa4hW5HUQu2uAedlYBP6DQWeeuJGDcjm+0tx9SkVnYpiXd5gEd2RWf4p3fd82AMc37hG3KeUibO0rMhGDYa60YRJOVJsMVcXnaRhIFWppddiHqN/YJyeBINZnNN4Igmc50mUPaXpk2IfnfsLFAFg0yDgUUNegk1UuE/rDMtqm4pr8yAHZnm/pGk2ba4sFafo1PVhEazOCRlskEM6X6eyv+gV/wauxBT4m+74/2iUdqSoKho8vTWJa3DP2GEe7xnQNpWFKlio9qymtuOdMwmiPqNgYHYY53j1XhtICRw/FiQA=1Sftjv" class="action-btn happ-btn">
+        <span>🚀</span> Happ 📡
+      </a>
+      
+      <span class="hint-text">если у вас нету Happ 👇</span>
+      
+      <button id="copyBtn" onclick="copyLink()" class="action-btn copy-btn">Скопировать ссылку</button>
+      
+      <span class="hint-text">скопируйте и зайдите в приложение(сами) из предоставленных ниже👇</span>
+      
+      <!-- Декоративные кнопки -->
+      <div class="action-btn incy-btn">
+        <span>🚀</span> INCY 🚀
+      </div>
+      <div class="action-btn tun-btn">
+        <span>🛡️</span> 2raytun 🛡️
+      </div>
+    </div>
+
+    <!-- Инфо-блоки -->
+    <div class="info-card">
+      <div class="info-title">⚡ Скорость</div>
+      <div class="info-text">Оптимизированные маршруты для минимального пинга.</div>
+    </div>
+    <div class="info-card">
+      <div class="info-title">🛡️ Безопасность</div>
+      <div class="info-text">Шифрование военного уровня на каждом узле.</div>
+    </div>
+    <div class="info-card">
+      <div class="info-title">🌐 Глобальное покрытие</div>
+      <div class="info-text">Более 75 локаций доступных в один клик.</div>
+    </div>
+  </div>
+
+  <script>
+    function copyLink() {
+      // Полная прямая ссылка на Gist
+      const textToCopy = "https://gist.githubusercontent.com/VSPBOOST/01c66e25eb8637828c9f6a7c87a0f1d2/raw/97fcdebd5bc6a0b73c1bce98d861538cb5c6569b/gistfile1.txt";
+      const btn = document.getElementById('copyBtn');
+      
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        const originalText = btn.innerText;
+        btn.innerText = "Скопировано ✅";
+        btn.classList.add('success');
+        
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.classList.remove('success');
+        }, 5000);
+      });
+    }
+  </script>
+</body>
+</html>
